@@ -1,0 +1,40 @@
+{
+ "facts": {
+  "accuracy": 74.30939226519338,
+  "base": 46.96132596685083,
+  "chance": 25.23020257826888,
+  "near": 98.89502762430939,
+  "phones": 506,
+  "rows": 1086,
+  "offers": 3761,
+  "right_budget": 80.88235294117648,
+  "right_middle": 64.23357664233576,
+  "right_upper": 65.67164179104478,
+  "right_flagship": 86.39705882352942
+ },
+ "limits": [
+  24900,
+  37500,
+  70500
+ ],
+ "brands": [
+  "ASUS",
+  "Apple",
+  "Benco",
+  "Google",
+  "Honor",
+  "Huawei",
+  "Infinix",
+  "Motorola",
+  "Nothing",
+  "OPPO",
+  "OnePlus",
+  "Samsung",
+  "Symphony",
+  "Tecno",
+  "Xiaomi",
+  "ZTE",
+  "realme",
+  "vivo"
+ ]
+}

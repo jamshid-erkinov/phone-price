@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phone price class</title>
+<meta name="theme-color" content="#efe9ff">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><h1 data-t="head"></h1><nav><button data-lang="en">EN</button><button data-lang="ru">RU</button><button data-lang="uz">UZ</button></nav></header>
+  <section id="phone" aria-live="polite"><div class="notch"></div>
+    <p id="group"></p><p id="money"></p><div id="steps" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="like" data-t="like"></p><ul id="similar"></ul>
+  </section>
+  <form id="form">
+    <label class="line"><span data-t="brand"></span><select name="brand"></select></label>
+    <div class="row"><span data-t="ram"></span><div data-name="ram"></div></div>
+    <div class="row"><span data-t="storage"></span><div data-name="storage"></div></div>
+    <div class="row"><span data-t="chip"></span><div data-name="chip"></div></div>
+    <label class="line"><span data-t="battery"></span><input type="range" name="battery" min="3000" max="9000" step="100" value="5500"><output></output></label>
+    <label class="line"><span data-t="screen"></span><input type="range" name="screen" min="5.9" max="8.2" step="0.05" value="6.7"><output></output></label>
+  </form>
+  <footer><p data-t="line"></p><button id="more" data-t="more"></button></footer>
+</main>
+<dialog id="details"><div>
+  <button class="x" data-close data-aria="close">×</button>
+  <h2 data-t="more"></h2><div id="notes"></div>
+  <p class="by">Jamshid Erkinov · <a href="https://jamshidbek-ml.work/">jamshidbek-ml.work</a></p>
+</div></dialog>
+<script src="text.js"></script><script src="i18n.js"></script><script src="app.js"></script>
+</body>
+</html>
